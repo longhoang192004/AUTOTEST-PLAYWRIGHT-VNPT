@@ -1,0 +1,113 @@
+import { test, expect } from '@playwright/test';
+
+test('test', async ({ page }) => {
+test.setTimeout(0);
+  await page.goto('https://debs-obrien.github.io/playwright-movies-app?category=Popular&page=1');
+  await page.waitForTimeout(20000);
+  await page.getByRole('search').click();
+  await page.getByRole('search').click();
+  await page.getByRole('textbox', { name: 'Search Input' }).fill('bad');
+  await page.getByRole('textbox', { name: 'Search Input' }).press('Enter');
+  await page.waitForTimeout(6000);
+  await page.getByRole('menu').click();
+  await page.getByRole('link', { name: 'Popular' }).click();
+  await page.waitForTimeout(3000);
+  await page.getByRole('menu').click();
+  await page.getByRole('link', { name: 'Top Rated' }).click();
+  await page.waitForTimeout(3000);
+  await page.getByRole('menu').click();
+  await page.getByRole('link', { name: 'Upcoming' }).click();
+  await page.waitForTimeout(6000);
+  await page.getByRole('link', { name: 'poster of Incoming Incoming' }).click();
+  await page.waitForTimeout(3000);
+  await page.getByRole('menu').click();
+  await page.getByRole('link', { name: 'Action' }).click();
+  await page.waitForTimeout(3000);
+  await page.getByRole('link', { name: 'poster of Bad Boys: Ride or' }).click();
+  await page.waitForTimeout(3000);
+  await page.getByRole('checkbox', { name: 'Toggle Switch' }).check();
+  await page.getByRole('button', { name: '☾' }).click();
+  await page.waitForTimeout(3000);
+  await page.getByRole('button', { name: 'Log In' }).click();
+  await page.waitForTimeout(6000);
+  await page.getByRole('textbox', { name: 'Email address' }).click();
+  await page.getByRole('textbox', { name: 'Email address' }).fill('long@gmail.com');
+  await page.getByRole('textbox', { name: 'Password' }).click();
+  await page.getByRole('textbox', { name: 'Password' }).fill('123');
+  await page.getByRole('button', { name: 'Login' }).click();
+  await page.waitForTimeout(6000);
+  await page.getByRole('button', { name: 'User Profile' }).click();
+  await page.getByRole('listitem').filter({ hasText: 'Create New List' }).click();
+  await page.waitForTimeout(2000);
+  await page.getByRole('textbox', { name: 'Name' }).click();
+  await page.getByRole('textbox', { name: 'Name' }).fill('action');
+  await page.getByRole('textbox', { name: 'Description' }).click();
+  await page.getByRole('textbox', { name: 'Description' }).fill('test');
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.waitForTimeout(3000);
+  await page.getByRole('textbox', { name: 'Add Item' }).click();
+  await page.getByRole('textbox', { name: 'Add Item' }).fill('a');
+  await page.waitForTimeout(8000);
+  await page.getByRole('button', { name: 'Alien Alien' }).click();
+  await page.waitForTimeout(6000);
+  await page.getByRole('link', { name: 'Choose Image' }).click();
+  await page.waitForTimeout(7000);
+  await page.getByRole('button', { name: 'SELECT for Alien' }).click();
+  await page.waitForTimeout(5000);
+  await page.getByRole('button', { name: 'User Profile' }).click();
+  await page.getByRole('link', { name: 'My Lists' }).click();
+  await page.waitForTimeout(2000);
+  await page.getByRole('link', { name: 'poster of action action' }).click();
+  await page.getByRole('button', { name: 'User Profile' }).click();
+  await page.waitForTimeout(3000);
+  await page.getByRole('listitem').filter({ hasText: 'Logout' }).click();
+  await page.waitForTimeout(6000);
+});
+
+
+
+// import { test, expect } from '@playwright/test';
+
+// test('test', async ({ page }) => {
+// test.setTimeout(0);
+//   await page.goto('https://debs-obrien.github.io/playwright-movies-app?category=Popular&page=1');
+//   await page.waitForTimeout(20000);
+//   await page.getByRole('search').click();
+//   await page.waitForTimeout(4000);
+//   await page.getByRole('textbox', { name: 'Search Input' }).fill('bat man');
+//   await page.getByRole('textbox', { name: 'Search Input' }).press('Enter');
+
+//   await page.getByRole('link', { name: 'poster of Prey Prey rating' }).click();
+//   await page.waitForTimeout(4000);
+//   await page.getByRole('button', { name: 'Log In' }).click();
+//   await page.waitForTimeout(4000);
+  
+//   await page.getByRole('textbox', { name: 'Email address' }).click();
+//   await page.getByRole('textbox', { name: 'Email address' }).fill('123@example.com');
+//   await page.getByRole('textbox', { name: 'Password' }).click();
+//   await page.getByRole('textbox', { name: 'Password' }).fill('123');
+//   await page.getByRole('button', { name: 'Login' }).click();
+
+//   await page.waitForTimeout(20000);
+//   await page.getByRole('button', { name: 'User Profile' }).click();
+//   await page.getByRole('link', { name: 'Create New List' }).click();
+//   await page.getByRole('textbox', { name: 'Name' }).click();
+//   await page.getByRole('textbox', { name: 'Name' }).fill('123123');
+//   await page.getByRole('textbox', { name: 'Description' }).click();
+//   await page.getByRole('textbox', { name: 'Description' }).click();
+//   await page.getByRole('textbox', { name: 'Description' }).fill('123123');
+//   await page.getByRole('button', { name: 'Continue' }).click();
+//   await page.getByRole('textbox', { name: 'Add Item' }).click();
+//   await page.getByRole('textbox', { name: 'Add Item' }).fill('bad');
+//   await page.getByRole('textbox', { name: 'Add Item' }).press('Enter');
+//   await page.getByRole('button', { name: 'Bad Boys: Ride or Die Bad' }).click();
+//   await page.getByRole('link', { name: 'Choose Image' }).click();
+//   await page.getByRole('button', { name: 'User Profile' }).click();
+//   await page.getByRole('listitem').filter({ hasText: 'My Lists' }).click();
+//   await page.getByRole('link', { name: 'poster of 123123 123123' }).click();
+//   await page.waitForTimeout(1000);
+//   await page.getByRole('button', { name: 'User Profile' }).click();
+//   await page.getByRole('button', { name: 'User Profile' }).click();
+//   await page.getByRole('listitem').filter({ hasText: 'Logout' }).click();
+//   await page.waitForTimeout(3000);
+// });

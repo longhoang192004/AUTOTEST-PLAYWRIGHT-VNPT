@@ -1,0 +1,9 @@
+username,password,expected
+longhoang19,0913979093LONGss,pass
+long,0913979093LONGss,pass
+howngan,Ngan2309@,pass
+howngan1,wrongpassword,pass
+longhoang1,0913979093LONGsss,pass
+long1,0913979093LONGss,pass
+howngan11,Ngan2309@,pass
+howngan2,wrongpassword,pass
